@@ -1,90 +1,45 @@
-<html>
-  <head>
-    <link rel="shortcut icon" href="https://cloud.githubusercontent.com/assets/10024457/5468999/7714f2aa-85fc-11e4-86d2-030508047ba3.png">
-    <title>FAMILY TREE</title>
-    <style type="text/css">
-	table.google-visualization-orgchart-table .google-visualization-orgchart-node-medium {
-		FONT-SIZE: 0.7em; FONT-WEIGHT: bold;text-decoration-color: #00ff00;
-		border-color : #dae5f4;
-	}
-	
-	.google-visualization-orgchart-node {
-		width: 240px;
-	}
-	
-	.google-visualization-orgchart-node-medium {
-		vertical-align: top;
-	}
-	
-	.google-visualization-orgchart-noderow-medium:nth-child(even)	
-	{
-		background-color : #FFE0B2;
-	}
-	
-	.google-visualization-orgchart-noderow-medium:nth-child(odd)	
-	{
-		background-color : #FFE0C2;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family Tree</title>
+  <link rel="shortcut icon" href="https://cloud.githubusercontent.com/assets/10024457/5468999/7714f2aa-85fc-11e4-86d2-030508047ba3.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="controls">
+    <label id="familyLabel">Family
+      <select id="family">
+        <option value="koliwada">Koliwada Family</option>
+        <option value="kolkunte">Kolkunte Family</option>
+        <option value="bellary">Bellary (Gururao Desai) Family</option>
+        <option value="arsikere">Arsikere (Arsikere Srinivasa) Family</option>
+      </select>
+    </label>
 
-	table.google-visualization-orgchart-table .google-visualization-orgchart-node {
-		BORDER-BOTTOM: #b5d9ea 2px solid; TEXT-ALIGN: center; BORDER-LEFT: #b5d9ea 2px solid; BACKGROUND-COLOR: #edf7ff; FONT-FAMILY: arial, helvetica; VERTICAL-ALIGN: middle; BORDER-TOP: #b5d9ea 2px solid; CURSOR: default; BORDER-RIGHT: #b5d9ea 2px solid; -moz-box-shadow: rgba(1, 1, 1, 1.0) 3px 3px 3px; -webkit-box-shadow: rgba(1, 1, 1, 1.0) 3px 3px 3px; -moz-border-radius: 5px; -webkit-border-radius: 5px
-	}
-	
-	img {
-		height : 100px;
-		width  : 100px;
-		border : 0.5px solid #021a40;	 
-		border-radius: 60%;
-	}
-	
-	img:hover {	
-		-webkit-transform:scale(1.25); /* Safari and Chrome */
-		-moz-transform:scale(1.25); /* Firefox */
-		-ms-transform:scale(1.25); /* IE 9 */
-		-o-transform:scale(1.25); /* Opera */
-		transform:scale(1.5);
-		border-radius: 5%;	
-		border : 1px solid #021a40;	
-	}
+    <label>Show
+      <select id="filter">
+        <option value="ALL">All</option>
+        <option value="MALE">Male only</option>
+      </select>
+    </label>
 
-	#img {
-		height : 20px;
-		width  : 20px;			 		
-	}
-	
-	#img:hover {			
-		border : 0px solid #021a40;	
-	}
-	</style>
-	
-	<script src="json/koliwada.json"></script>
-	<script src="json/kolkunte.json"></script>
-	<script src="json/bellary.json"></script>
-	<script src="json/arsikere.json"></script>
-	
-	<script type='text/javascript' src='core.js'></script>
-	<script type='text/javascript' src='profile.js'></script>
-	
-    	<script type='text/javascript' src='https://www.google.com/jsapi'></script>
-	<script type="text/javascript" src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
-	
-	<script type='text/javascript'>
-		google.load('visualization', '1', {packages:['orgchart']});
-      		google.setOnLoadCallback(drawChart);
-	</script>
-  </head>
-  <body bgcolor='#FFEBCC'>
-  	<select id='STYPE' autofocus onchange="drawChart()">
-  		<option value="ALL">ALL</option>
-  		<option value="MALE">MALE ONLY</option>
-	</select>
-	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-	<select id='SOURCE' autofocus onchange="drawChart()">
-  		<option value="KOLIWADA">KOLIWADA FAMILY</option>
-  		<option value="KOLKUNTE">KOLKUNTE FAMILY</option>
-  		<option value="BELLARY">BELLARY (GURURAO DESAI) FAMILY</option>
-  		<option value="ARSIKERE">ARSIKERE (ARSIKERE SRINIVASA) FAMILY</option>
-	</select>
-    	<div id='chart_div'></div>
- <body>
+    <label>Search
+      <input id="search" type="search" placeholder="Type a name, press Enter" autocomplete="off">
+    </label>
+
+    <span class="legend" aria-hidden="true">
+      <i class="swatch alive"></i> Alive
+      <i class="swatch dead"></i> Deceased
+    </span>
+  </header>
+
+  <p id="status" role="status" aria-live="polite"></p>
+  <main id="chart" aria-label="Family tree chart"></main>
+
+  <!-- Google Charts loader (the old www.google.com/jsapi no longer works) -->
+  <script src="https://www.gstatic.com/charts/loader.js" onerror="window.__chartsFailed = true"></script>
+  <script src="js/app.js"></script>
+</body>
 </html>

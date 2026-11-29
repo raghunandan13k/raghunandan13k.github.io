@@ -1,0 +1,23 @@
+[
+  {"id":"1","name":"KOLKUNTE","parent":"","alive":false,"gender":"M","photo":"https://cloud.githubusercontent.com/assets/10024457/5355115/e7b87dda-7fb5-11e4-9d3a-28e137858d03.jpg"},
+  {"id":"1001","name":"KHADHI SHANKARAPPA","parent":"1","alive":false,"gender":"M"},
+  {"id":"2001","name":"RAMDAS K S","parent":"1001","alive":false,"gender":"M"},
+  {"id":"2002","name":"NAGARAJ K S","parent":"1001","alive":true,"gender":"M"},
+  {"id":"20021","name":"SHREE HARSHA S N","parent":"2002","alive":true,"gender":"M"},
+  {"id":"20022","name":"DEEPAK","parent":"2002","alive":true,"gender":"M","birthday":"20th November"},
+  {"id":"200211","name":"ADHITI","parent":"20022","alive":true,"gender":"F"},
+  {"id":"2003","name":"PRABHAKAR K S","parent":"1001","alive":true,"gender":"M"},
+  {"id":"20031","name":"DIVYA KIRAN","parent":"2003","alive":true,"gender":"F"},
+  {"id":"200311","name":"AVANI KIRAN","parent":"20031","alive":true,"gender":"F"},
+  {"id":"20032","name":"KAVYA K P","parent":"2003","alive":true,"gender":"F","birthday":"23rd December"},
+  {"id":"2004","name":"GOPINATH K S","parent":"1001","alive":true,"gender":"M"},
+  {"id":"20041","name":"ANVITHA G","parent":"2004","alive":true,"gender":"F","birthday":"13th May"},
+  {"id":"2005","name":"BHARATHI KRISHNAMURTHY","parent":"1001","alive":true,"gender":"F","birthday":"6th February"},
+  {"id":"20051","name":"RAGHUNANDAN KRISHNAMURTHY","parent":"2005","alive":true,"gender":"F","mobile":"9900166130","whatsapp":"YES","email":"raghunandan13k@gmail.com","birthday":"28th June","photo":"https://cloud.githubusercontent.com/assets/10024457/5278852/0885c98e-7b04-11e4-92e7-7a724fa20822.PNG"},
+  {"id":"200511","name":"SAMARTH RAGHUNANDAN","parent":"20051","alive":true,"gender":"F","birthday":"8th September","photo":"https://cloud.githubusercontent.com/assets/10024457/5279032/301c0eca-7b06-11e4-8366-c3ebda454ca2.png"},
+  {"id":"20052","name":"VEDANARAYANA KRISHNAMURTHY","parent":"2005","alive":true,"gender":"F","mobile":"9845413446","whatsapp":"YES","email":"vedanarayana_k@gmail.com","birthday":"23rd December"},
+  {"id":"2006","name":"GEETHA SHANKARANARAYANA","parent":"1001","alive":true,"gender":"F"},
+  {"id":"20061","name":"RAKSHITHA SHANKARANARAYANA","parent":"2006","alive":true,"gender":"F","birthday":"7th January"},
+  {"id":"2007","name":"JAYASHREE RAVINDRA","parent":"1001","alive":true,"gender":"F"},
+  {"id":"20071","name":"MADHUKARA RAVINDRA","parent":"2007","alive":true,"gender":"F","birthday":"29th October"}
+]
